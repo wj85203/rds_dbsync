@@ -1,4 +1,6 @@
 # dbsync 项目
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fwj85203%2Frds_dbsync.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fwj85203%2Frds_dbsync?ref=badge_shield)
+
 
 dbsync 项目目标是围绕 PostgreSQL Greenplum ,实现易用的数据的互迁功能。
 
@@ -84,3 +86,7 @@ dbsync 项目目标是围绕 PostgreSQL Greenplum ,实现易用的数据的互�
 
 ## 问题反馈
 有任何问题，请反馈到 https://github.com/aliyun/rds_dbsync issues 或联系 158306855@qq.com
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fwj85203%2Frds_dbsync.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fwj85203%2Frds_dbsync?ref=badge_large)
